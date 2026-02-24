@@ -1,0 +1,38 @@
+<DIV CLASS="container">
+                         <DIV ID="myCarousel" CLASS="carousel slide" DATA-RIDE="carousel"  >
+						 
+                             <!-- Indicators -->
+                             <OL CLASS="carousel-indicators">
+                                 <LI DATA-TARGET="#myCarousel" DATA-SLIDE-TO="0" CLASS="active"></LI>
+                                 <LI DATA-TARGET="#myCarousel" DATA-SLIDE-TO="1"></LI>
+                                 <LI DATA-TARGET="#myCarousel" DATA-SLIDE-TO="2"></LI>
+                             </OL>
+
+                             <!-- Wrapper for slides -->
+                             <DIV CLASS="carousel-inner">
+                                 <DIV class="item active">
+                                    <IMG SRC="ImagenesPI/LogoFB.JPG" ALT="Los Angeles" STYLE="WIDTH:20%;">
+                                 </DIV>
+
+                                 <DIV class="item">
+                                     <IMG SRC="ImagenesPI/LogoFB.JPG" ALT="Chicago" STYLE="WIDTH:20%;">
+                                 </DIV>
+    
+                                 <DIV class="item">
+                                     <IMG SRC="ImagenesPI/LogoFB.JPG" ALT="New york" STYLE="WIDTH:20%;">
+                                 </DIV>
+                             </DIV>
+
+                             <!-- Left and right controls -->
+                             <A CLASS="left carousel-control" HREF="#myCarousel" DATA-SLIDE="prev">
+                                 <SPAN CLASS="glyphicon glyphicon-chevron-left"></SPAN>
+                                 <SPAN CLASS="sr-only">Previous</SPAN>
+                             </A>
+                             <A class="right carousel-control" href="#myCarousel" DATA-SLIDE="next">
+                                 <SPAN CLASS="glyphicon glyphicon-chevron-right"></SPAN>
+                                 <SPAN CLASS="sr-only">Next</SPAN>
+                             </A>
+                         </DIV>
+                     </DIV>
+				 </TH>
+		     </TABLE>

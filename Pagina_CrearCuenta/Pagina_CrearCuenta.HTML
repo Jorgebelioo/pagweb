@@ -1,0 +1,111 @@
+<!DOCTYPE HTML>
+<HTML LANG="ES">
+     <HEAD>
+	     <TITLE>
+		     Crear Cuenta
+		 </TITLE>
+		 <!-- Aplicamos caracteres especiales al navegador -->
+		 <META CHARSET = "UTF-8">
+		 
+		 <!-- Pagina Responsiva a dispositivos moviles-->
+         <META NAME = "VIEWPORT" CONTENT = "WIDTH = DEVICE-WIDTH, INITIAL SCALE = 1">	
+		 
+		 <!-- Aplicamos CSS -->
+		 <LINK REL=StyleSheet HREF = "../EstilosCSS/Estilo2.CSS" TYPE = "TEXT/CSS" MEDIA=SCREEN>
+		 
+		 <!-- Bootstrap -->
+		 <LINK REL = "STYLESHEET" HREF = "https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"> <!-- Bootstrap, ultima version de CSS--> 
+	     <SCRIPT SRC = "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></SCRIPT> <!-- JQuery -->
+		 <SCRIPT SRC = "https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></SCRIPT> <!-- Popover -->
+		 <SCRIPT SRC = "https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></SCRIPT> <!-- Bootstrap, ultima version de JavaScript-->
+		 
+	     <!-- Script para validad JS-->
+		 <SCRIPT TYPE = "TEXT/JAVASCRIPT" SRC = "../ScriptsJS/Crearcuenta.js"></SCRIPT>
+	 </HEAD>
+	 <BODY>
+	     <HEADER>
+		      Crear Cuenta
+		 </HEADER>
+		 <DIV CLASS = "Contenedor">
+		     <FORM CLASS = "Formulario" METHOD = "POST" ACTION = "CrearCuenta_BD.php">
+			 
+			     <LABEL FOR = "ID_Text_Apellidos_Usuario"> Apellidos: </LABEL>
+				 
+				 <TABLE WIDTH = "100%">
+				     <TH WIDTH = "50%">
+				          <INPUT TYPE = "TEXT" NAME = "Name_Text_Apellidos_Usuario" ID = "ID_Text_Apellidos_Usuario" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Apellido(s)" MAXLENGHT = "30" onkeyup= "this.value = this.value.toUpperCase()"><BR>
+				     </TH>
+					 <TH WIDTH = "50%">
+				         <DIV CLASS = "alert alert-danger" ID = "ID_Alerta1">
+				              Ingresa <STRONG> Car&aacute;cteres A-Z, NO usar &Ntilde;</STRONG>
+				          </DIV>
+					 </TH>
+		         </TABLE>
+				 
+				 <LABEL FOR = "ID_Text_Nombres_Usuario"> Nombres: </LABEL> 
+				 
+				 <TABLE WIDTH = "100%">
+				     <TH WIDTH = "50%">
+				         <INPUT TYPE = "TEXT" NAME = "Name_Text_Nombres_Usuario" ID = "ID_Text_Nombres_Usuario" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Nombre(s)" MAXLENGHT = "30" onkeyup="this.value = this.value.toUpperCase()"><BR>
+				     </TH>
+					 <TH WIDTH = "50%">
+				         <DIV CLASS = "alert alert-danger" ID = "ID_Alerta2">
+				              Ingresa <STRONG> Car&aacute;cteres A-Z,  NO usar &Ntilde; </STRONG>
+				          </DIV>
+					 </TH>
+		         </TABLE>
+				 <HR>
+				 
+				 <LABEL FOR = "ID_Text_Correo"> Correo El&eacute;ctronico: </LABEL>
+				 
+				 <TABLE WIDTH = "100%">
+				     <TH WIDTH = "25%">
+				         <INPUT TYPE = "TEXT" NAME = "Name_Text_Correo" ID = "ID_Text_Correo" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Ingresa tu Correo El&eacute;ctronico" MAXLENGHT = "40"> <BR>
+                     </TH>
+					 <TH WIDTH = "25%">
+                         <SELECT NAME="Name_Direccion_Correo" ID="ID_Direccion_Correo">
+						     <OPTION VALUE="Nada">Seleccione Opcion</OPTION>
+                             <OPTION VALUE="@gmail.com">@gmail.com</OPTION>
+                             <OPTION VALUE="@outlook.com">@outlook.com</OPTION>
+                             <OPTION VALUE="@hotmail.com">@hotmail.com</OPTION>
+                          </SELECT>
+					 </TH>
+					 <TH WIDTH = "50%">
+				         <DIV CLASS = "alert alert-danger" ID = "ID_Alerta3">
+				              Ingresa Correo El&eacute;ctronico <STRONG> Valido </STRONG>
+				          </DIV>
+					 </TH>
+		         </TABLE>
+				 <HR>
+				 <LABEL FOR = "ID_Text_Contrasena"> Contrase&ntilde;a: </LABEL>
+				 <TABLE WIDTH = "100%">
+				     <TH WIDTH = "50%">       
+				         <INPUT TYPE = "PASSWORD" NAME = "Name_Text_Contrasena" ID = "ID_Text_Contrasena" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Ingresa tu Contrase&ntilde;a" MAXLENGHT = "20"> <BR>
+				     </TH>
+					 <TH WIDTH = "50%">
+				         <DIV CLASS = "alert alert-danger" ID = "ID_Alerta4">
+				              Ingresa Contrase&ntilde;a con <STRONG> 5 o M&aacute;s </STRONG> C&aacute;racteres
+				          </DIV>
+					 </TH>
+		         </TABLE>
+				 
+				 <LABEL FOR = "ID_Text_Verificar_Contrasena"> Verificar Contrase&ntilde;a: </LABEL>
+				 
+				 <TABLE WIDTH = "100%">
+				     <TH WIDTH = "50%"> 
+				         <INPUT TYPE = "PASSWORD" ID = "ID_Text_Verificar_Contrasena" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Verifica tu Contrase&ntilde;a" MAXLENGHT = "20"> <BR>
+			         </TH>
+					 <TH WIDTH = "50%">
+				         <DIV CLASS = "alert alert-danger" ID = "ID_Alerta5">
+				              Ingresa Contrase&ntilde;a que<STRONG> Coincida </STRONG>
+				          </DIV>
+					 </TH>
+		         </TABLE>
+				 <INPUT TYPE="CHECKBOX" ID="ID_Checkbox" NAME="Terminos_Condiciones" VALUE="Acepto_terminos">
+                 <LABEL FOR="Terminos_Condiciones"> He le&iacute;do y acepto los <A HREF = "../Pagina_TermCond/Pagina_TermCond.html"> T&eacute;rminos y Condiciones </A>. </label><br>
+			     <BUTTON TYPE = "SUBMIT" CLASS = "btn btn-primary" ID ="ID_Submit_Cuenta"> Crear Cuenta </BUTTON>
+				 
+			 </FORM>
+		 </DIV>
+	 </BODY>
+</HTML>

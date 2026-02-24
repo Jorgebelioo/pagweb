@@ -1,0 +1,22 @@
+BODY
+   {
+     Background-Color: WHITE;
+   }
+   
+HEADER
+   {
+	 BACKGROUND-COLOR: #A6A6A6;
+	 PADDING-TOP: 25px;
+     MARGIN-BOTTOM: 20px;	 
+   }
+   
+FOOTER
+   {
+     
+     Background-Color: WHITE;
+   }
+P
+   {
+     TEXT-ALIGN: CENTER;
+	 FONT-FAMILY: Comic Sans;
+   }

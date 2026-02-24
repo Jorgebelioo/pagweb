@@ -1,0 +1,138 @@
+<!-- Jorge Alberto Lara Beltrán 5° J-->
+<!DOCTYPE HTML>
+<HTML LANG="ES">
+     <HEAD>  
+	     <TITLE> 
+		     Inicio de Sesion
+		 </TITLE>
+		 <!-- Aplicamos caracteres especiales al navegador -->
+		 <META CHARSET = "UTF-8">
+		 
+		 <!-- Pagina Responsiva a dispositivos moviles-->
+         <META NAME = "VIEWPORT" CONTENT = "WIDTH = DEVICE-WIDTH, INITIAL SCALE = 1">	
+		 
+		 <!-- Aplicamos CSS -->
+		 <LINK REL=StyleSheet HREF = "../EstilosCSS/Estilo1.CSS" TYPE = "TEXT/CSS" MEDIA=SCREEN>
+		 <LINK REL=StyleSheet HREF = "../EstilosCSS/Estilo3.CSS" TYPE = "TEXT/CSS" MEDIA=SCREEN>
+		 
+		 
+		 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+         <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+		 
+		 <!-- Font Awesome -->
+		 <script src="https://kit.fontawesome.com/2525128544.js" crossorigin="anonymous"></script>
+		 
+		 <!-- Bootstrap CSS -->
+         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.4/css/bootstrap.min.css" crossorigin="anonymous">
+		 
+		 
+		 <!-- Script para
+		 <SCRIPT TYPE = "TEXT/JAVASCRIPT" SRC = "../ScriptsJS/Inicio.js"></SCRIPT>
+		 -->
+	 </HEAD>
+	 <BODY> 
+	     <!-- Cabecera -->
+	     <HEADER>
+		     <!-- Logos de Redes sociales -->
+		     <DIV CLASS = "container">
+			     <DIV CLASS = "row">
+				 
+				     <DIV CLASS = "col-sm-6">
+					     <IMG SRC = "ImagenesPI/ElectriControl.PNG" ALT = "ElectriControl" WIDTH = "180 PX" HEIGHT = "180 PX">
+					 </DIV>
+					 
+					 <DIV CLASS = "col-sm-6" ALIGN = "RIGHT">
+					     <FONT STYLE = "COLOR: WHITE">
+						     <FONT STYLE = "FONT-SIZE: 20px">
+						         Sigue nuestras redes sociales:
+							 </FONT>
+						 </FONT>
+					     <UL CLASS = "social-header list-inline text-xs-right">
+				             <LI CLASS = "list-inline-item">
+						         <A HREF = "https://www.facebook.com/bangtan.official/">
+                                     <SPAN CLASS = "fa-stack f-lg">
+                                         <I CLASS = "fa fa-circle fa-stack-2x"></I>
+							             <I CLASS = "fa fa-facebook fa-stack-1x fa-inverse"></I>
+                                     </SPAN>									 
+                                 </A>
+					         </LI>
+							 <LI CLASS = "list-inline-item">
+						         <A HREF = "https://www.instagram.com/pitbull/?hl=es-la">
+                                     <SPAN CLASS = "fa-stack f-lg">
+                                         <I CLASS = "fa fa-circle fa-stack-2x"></I>
+							             <I CLASS = "fa fa-instagram fa-stack-1x fa-inverse"></I>
+                                     </SPAN>									 
+                                 </A>
+					         </LI>
+							 <LI CLASS = "list-inline-item">
+						         <A HREF = "https://twitter.com/vegetta777?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor">
+                                     <SPAN CLASS = "fa-stack f-lg">
+                                         <I CLASS = "fa fa-circle fa-stack-2x"></I>
+							             <I CLASS = "fa fa-twitter fa-stack-1x fa-inverse"></I>
+                                     </SPAN>									 
+                                 </A>
+					         </LI>
+                         </UL>  			
+					 </DIV>
+				 
+				 </DIV>
+			 </DIV>
+		 </HEADER>
+
+		 <!-- Division para iniciar sesion-->
+		 <DIV>
+		     <TABLE WIDTH = "50%">
+			     <TH>
+			         <P> 
+					     <FONT SIZE = 5 COLOR = "#0774D9">
+				             INICIAR SESI&Oacute;N
+						 </FONT>
+				     </P>
+				 </TH>
+			 </TABLE>
+			 <!-- Inicio de sesion -->
+		     <TABLE WIDTH = "100%">
+			     <TH WIDTH = "50%">
+				     <DIV CLASS = "Contenedor">
+		                 <FORM CLASS = "Formulario">
+				 
+				             <LABEL FOR = "ID_Text_Correo_Usuario"> Correo El&eacute;ctronico: </LABEL>
+				             <INPUT TYPE = "TEXT" ID = "ID_Text_Correo" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Ingresa tu Correo El&eacute;ctronico" MAXLENGHT = "40" REQUIRED> <BR>
+			     
+				             <LABEL FOR = "ID_Text_Nombres_Usuario"> Contrase&ntilde;a: </LABEL>
+				             <INPUT TYPE = "TEXT" ID = "ID_Text_Contrasena" CLASS = "CLASS_Text_Ingresar_Datos" PLACEHOLDER = "Ingresa tu Contrase&ntilde;a" MAXLENGHT = "20" REQUIRED> <BR>
+				             
+							 <!-- Boton para iniciar sesion -->
+			                 <BUTTON TYPE = "SUBMIT" CLASS = "btn btn-primary" ID ="ID_Submit_Sesion"> Iniciar Sesion </BUTTON>
+			             </FORM>
+		             </DIV>
+				 </TH>
+				 <TH WIDTH = "50%">
+				     
+				 </TH>
+			 </TABLE>	     
+		     <!-- Aviso sobre si olvidaste contraseña -->
+			 <TABLE WIDTH = "49%">
+			     <TH> 
+				     <P>
+				         <!-- Link a la pagina para entrar directo -->
+				         <A HREF = "../Pagina_Principal/Pagina_Principal.html"> Link para entrar a la pagina principal </A>
+			         </P>
+				     <P>
+				          <A HREF = ""> &iquest;Olvidaste tu contrase&ntilde;a? </A>
+			         </P>
+					 <P>
+					 <P>
+					     <!-- Link a la pagina para crear cuenta -->
+				         <A HREF = "../Pagina_CrearCuenta/Pagina_CrearCuenta.html"> &iquest;No tienes cuenta? </A>
+			         </P>
+				 </TH>
+			 </TABLE>
+		 </DIV>
+		 <!-- Pie de Pagina -->
+		 <FOOTER>
+		    
+		 </FOOTER>
+	 </BODY>
+</HTML>

@@ -1,0 +1,131 @@
+/* Estilo de los componentes del Form */
+
+HEADER
+{
+	 WIDTH: 80%;
+	 HEIGHT: AUTO;
+	 MARGIN: 50px AUTO 0px AUTO; /* Arriba - Derecha -  Abajo - Izquierda */
+	 BORDER-RADIUS: 5px 5px 0px 0px;
+	 BACKGROUND-COLOR: #0774D9;
+	 PADDING: 30px OPX 30px 0px;
+	 COLOR: WHITE;
+	 TEXT-ALIGN: CENTER;
+	 BORDER: 1px SOLID #0774D9;
+     BOX-SIZING: BORDER-BOX;	 /* Para que en el width y el height no se desborde */
+	 FONT-SIZE: 40px;
+}
+
+.Contenedor /* Agregar al final user-select */
+{
+	 WIDTH: 80%;
+	 HEIGHT: AUTO;
+	 MARGIN: AUTO;
+	 BORDER-RADIUS: 0px 0px 5px 5px;
+	 BACKGROUND-COLOR: #F2F2F2;
+	 PADDING: 30px;
+	 BORDER: 1px;
+	 BORDER: 1px SOLID #0774D9;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+}
+
+INPUT[TYPE = TEXT]
+{
+	 WIDTH: 100%;
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
+INPUT[TYPE = PASSWORD]
+{
+	 WIDTH: 100%;
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
+INPUT[TYPE = EMAIL]
+{
+	 WIDTH: 100%;
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
+INPUT[TYPE = CHECKBOX]
+{
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+}
+
+#ID_Submit_Cuenta
+{    
+     WIDTH: 100%;
+	 CURSOR: POINTER;
+	 FONT-SIZE: 40px;
+	 FONT-FAMILY: "Times New Roman";
+	 PADDING: 15px 0px 15px 0px;
+}
+
+#ID_Submit_Cuenta:HOVER
+{
+	 BACKGROUND-COLOR: #004E95;
+}
+
+#ID_Alerta1,#ID_Alerta2,#ID_Alerta3,#ID_Alerta4,#ID_Alerta5
+{
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
+#ID_Direccion_Correo
+{
+	 WIDTH: 100%;
+	 PADDING: 12px 0px 12px 12px;
+	 MARGIN: 5px 0px 20px 0px;
+	 /* Display Inline Block*/
+	 BORDER: 1px SOLID #CCC   ;
+	 BORDER-RADIUS: 4px;
+	 BOX-SIZING: BORDER-BOX; /* Para que en el width y el height no se desborde */
+	 CURSOR: POINTER;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
+LABEL
+{
+	 FONT-WEIGHT: BOLD;
+	 FONT-SIZE: 20px;
+	 FONT-FAMILY: "Times New Roman";
+}
+
